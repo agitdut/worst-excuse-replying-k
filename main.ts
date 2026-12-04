@@ -10,7 +10,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const EXCUSE =
-  "I read all three paragraphs twice, drafted a beautiful reply in my head, then my thumb panicked at the word count and filed my entire emotional response under 'k'.";
+  "I read your three paragraphs twice, felt every word, then my phone died at 1% mid-reply and 'k' was the last thing it ever said to you.";
 
 function main(): void {
   // Gate self-check, mirroring the bounty gate: UTF-8 text of 1 to 280
